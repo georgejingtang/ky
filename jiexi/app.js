@@ -80,7 +80,7 @@
     var res = { filters: f, items: pool, where: "filter" };
     if (f.zh.length) {
       res.items = pool.filter(function (q) {
-        var hay = [q.answerZh, q.note || ""].concat(q.basis, q.wrong.map(function (w) { return w.tag + w.text; })).join(" ");
+        var hay = [q.answerZh || "", q.note || ""].concat(q.basis || [], (q.wrong || []).map(function (w) { return w.tag + w.text; })).join(" ");
         return f.zh.every(function (z) { return hay.indexOf(z) >= 0; });
       });
     }
@@ -94,7 +94,9 @@
       else {
         // 题干和选项里没有，就退一步到原文定位段落里找
         res.items = res2.filter(function (q) {
-          var hay = q.context.map(function (c) { return plain(c.text); }).join(" ");
+          // 没写定位段落的题（如 2027）就在整篇原文里找
+          var hay = q.context.length ? q.context.map(function (c) { return plain(c.text); }).join(" ")
+            : passages[q.passage].paragraphs.join(" ");
           return f.words.every(function (w) { return wordRe(w).test(hay); });
         });
         res.where = "context";
@@ -202,9 +204,9 @@
     var map = (q.map || []).length ? '<div class="map">' + q.map.map(function (m) {
       return "<div><code>" + esc(m[0]) + "</code><span>≈</span><code>" + esc(m[1]) + "</code></div>";
     }).join("") + "</div>" : "";
-    var basis = q.basis.map(function (b) { return "<p>" + rich(b) + "</p>"; }).join("");
+    var basis = (q.basis || []).map(function (b) { return "<p>" + rich(b) + "</p>"; }).join("");
     var note = q.note ? '<p style="margin-top:6px">' + rich(q.note) + "</p>" : "";
-    var wrong = q.wrong.map(function (w) {
+    var wrong = (q.wrong || []).map(function (w) {
       return '<li><span class="k">' + esc(w.k) + '</span><span><span class="tag">' + esc(w.tag) + "</span>" + rich(w.text) + "</span></li>";
     }).join("");
     // 先做题：定位段落本身就暴露答案位置，和分析一起隐藏，点“显示答案与分析”后才出现
@@ -216,9 +218,11 @@
       '<div class="ana' + (quiz ? " hidden" : "") + '">' +
         // 顺序：先做题 → 再检查（译文）→ 最后看答案与分析
         '<div class="btns">' + zhBtn + anaBtn(quiz) + "</div>" +
-        '<div class="ans"><span class="badge">答案 ' + esc(q.answer) + "</span><strong>" + esc(q.answerZh) + "</strong></div>" +
+        // 还没有答案的年份（如刚考完的 2027）：只有原文、试题和英汉对照，不写答案与分析
+        (q.answer ? '<div class="ans"><span class="badge">答案 ' + esc(q.answer) + "</span><strong>" + esc(q.answerZh) + "</strong></div>" +
         "<div><h3>定位与依据</h3>" + basis + map + note + "</div>" +
-        '<div><h3>排除</h3><ul class="wrong">' + wrong + "</ul></div>" +
+        '<div><h3>排除</h3><ul class="wrong">' + wrong + "</ul></div>"
+        : '<div class="ans"><span class="badge">暂无答案</span><strong>本年只收录原文、试题和英汉对照译文，没有答案与解析</strong></div>') +
       "</div></section>";
   }
 
@@ -318,7 +322,7 @@
     }
     var shown = r.items.slice(0, MAX_ROWS);
     var msg = "找到 " + r.items.length + " 题";
-    if (r.where === "context") msg += "（题干和选项里没有这个词，以下是原文定位段落中出现的）";
+    if (r.where === "context") msg += "（题干和选项里没有这个词，以下是原文中出现的）";
     if (r.items.length > MAX_ROWS) msg += "，先显示前 " + MAX_ROWS + " 题，可以加上年份缩小范围";
     $status.textContent = msg + "。";
 
@@ -329,7 +333,7 @@
     });
     $results.classList.toggle("zh-all", zhAll);
     $results.innerHTML = toolbar() + groups.map(function (g) { return groupHTML(g, seen[g]); }).join("");
-    highlight($results, r.filters.words, r.where === "context" ? ".para" : ".stem, .opt");
+    highlight($results, r.filters.words, r.where === "context" ? ".para, .full p" : ".stem, .opt");
   }
 
   // ---------- events ----------
