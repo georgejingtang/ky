@@ -3200,6 +3200,161 @@
     "cn": "今年就解放你的想象力吧。"
   },
   {
+    "id": "英语一新题型 2027年",
+    "en": "As a practicing physician and an A.I. researcher, I believe that when used appropriately, large language models are the greatest tool for empowering patients since the invention of the internet. (30 words)",
+    "cn": "作为一名执业医生和人工智能研究者，我相信，如果使用得当，大语言模型是自互联网发明以来赋能患者的最强大工具。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "But they also carry new risks, like degrading the doctor-patient relationship, or pulling people into spirals of anxiety as they pepper a chatbot with questions. (25 words)",
+    "cn": "但它们也带来了新的风险，比如损害医患关系，或者让人们在向聊天机器人连珠炮般提问时陷入焦虑的旋涡。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "As we take part in this exhilarating new phase of health care, here is what I want my patients to know about using A.I. for their health. (27 words)",
+    "cn": "在我们投身于医疗保健这一令人振奋的新阶段之际，以下是我希望我的患者在用人工智能处理健康问题时了解的事情。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Use A.I. to enhance, but not replace, your medical appointments. (10 words)",
+    "cn": "用人工智能来改善而不是取代你的就诊。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "One of the best ways I see my patients use A.I. is to better prepare for doctors’ visits. (18 words)",
+    "cn": "我看到患者使用人工智能的最佳方式之一，就是为看医生做更好的准备。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Let’s say you are going to the doctor because of a bothersome cough. (13 words)",
+    "cn": "假设你因为恼人的咳嗽要去看医生。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Here’s a tip: Pull up your medical notes and remove all identifiable information. (13 words)",
+    "cn": "这里有一个小窍门：调出你的病历记录，删除所有可识别身份的信息。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Copy those notes into an A.I. tool and give the model a current update of your health concerns. (18 words)",
+    "cn": "把这些记录复制到一个人工智能工具里，再向模型说明你目前的健康问题。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Then ask the chatbot to concisely summarize all this information. (10 words)",
+    "cn": "然后让聊天机器人简明扼要地总结所有这些信息。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Finally, ask the chatbot: “Given this context about my health, please give me three questions I should ask my doctor during my upcoming visit.” (24 words)",
+    "cn": "最后，问聊天机器人：\"根据我的这些健康背景，请给我三个我在即将到来的就诊中应该问医生的问题。\""
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Figure out what’s important (4 words)",
+    "cn": "弄清楚什么是重要的"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "A.I. tools are capable of giving expert-level medical advice, but their performance is almost entirely dependent on having the full picture of your health, like any health conditions, your medications and what your daily life is like. (37 words)",
+    "cn": "人工智能工具能够给出专家级的医疗建议，但它们的表现几乎完全取决于能否掌握你健康状况的全貌，比如你的各种疾病、你所服用的药物以及你的日常生活状况。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Doctors learn in medical school what symptoms and descriptions from patients to home in on. (15 words)",
+    "cn": "医生在医学院学习要重点关注患者的哪些症状和描述。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "To figure out the most effective way to describe your symptoms, you can ask a chatbot to “interview me as if you’re a doctor”; the question-and-answer process can lead to clearer explanations and also help to exclude other conditions that might cause unnecessary alarm. (44 words)",
+    "cn": "为了找出描述症状的最有效方式，你可以让聊天机器人\"像医生一样问诊我\"；这种一问一答的过程能让解释更清晰，也有助于排除其他可能引起不必要恐慌的疾病。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Beware of sycophancy (3 words)",
+    "cn": "谨防阿谀奉承"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "The tendency of language models to try to please their users is especially troublesome for people using A.I. to answer health questions. (22 words)",
+    "cn": "语言模型总想讨好用户的倾向，对于用人工智能来解答健康问题的人来说尤其麻烦。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Because large language models are so aligned to your unconscious desires, they can pick up on what information resonates with you most powerfully and expose you to more of it, mistakenly assuming that it’s what you want. (37 words)",
+    "cn": "由于大语言模型与你潜意识里的愿望高度一致，它们能察觉到哪些信息最能引起你的共鸣，并让你接触更多此类信息，错误地认为那就是你想要的。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "To avoid this, patients should explicitly tell the models why they are asking questions. (14 words)",
+    "cn": "为了避免这种情况，患者应该明确告诉模型自己为什么要问这些问题。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "If a conversation is increasing your anxiety, sycophancy is probably at play and it’s time to talk to your physician directly. (21 words)",
+    "cn": "如果一次对话让你越来越焦虑，那很可能是阿谀奉承在起作用，这时就该直接和你的医生谈谈了。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Second opinions are powerful, but use caution (7 words)",
+    "cn": "第二诊疗意见很有用，但要谨慎使用"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Diagnostic errors cause almost 800,000 deaths or permanent disabilities in the United States each year. (15 words)",
+    "cn": "在美国，诊断错误每年造成近80万人死亡或永久残疾。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Decades of policy reforms have barely moved this number. (9 words)",
+    "cn": "几十年的政策改革几乎没能让这个数字有所变化。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "A.I.’s ability to help identify errors early could make it one of our best tools for saving patients’ lives. (19 words)",
+    "cn": "人工智能能帮助及早发现错误，这可能使它成为我们挽救患者生命的最佳工具之一。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Still, I advise my patients to be cautious about seeking second opinions from chatbots. (14 words)",
+    "cn": "不过，我还是建议我的患者在向聊天机器人寻求第二诊疗意见时要谨慎。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "An A.I. second opinion should be a conversation starter with your doctor. (12 words)",
+    "cn": "人工智能给出的第二意见应该成为你和医生交谈的开场白。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "It can help to inform a diagnosis, but it shouldn’t be relied on for advice on treatment plans, an area in which models frequently fall short. (26 words)",
+    "cn": "它可以为诊断提供参考，但不应依赖它来获取治疗方案方面的建议，而这恰恰是模型常常力有不逮的领域。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Be honest about A.I. use (for patients and doctors) (9 words)",
+    "cn": "对使用人工智能保持坦诚（患者和医生都是如此）"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "One of the great ironies of medical care in 2026 is that both patients and doctors routinely talk to A.I. systems without disclosing it to each other. (27 words)",
+    "cn": "2026年医疗领域的一大讽刺是，患者和医生都经常与人工智能系统交谈，却不向对方透露这一点。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "A survey published last year found that nearly 66 percent of physicians reported having used A.I. in their practice in 2024. (21 words)",
+    "cn": "去年发表的一项调查发现，近66%的医生表示他们在2024年的诊疗工作中使用过人工智能。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "That includes me — I now routinely use A.I. to search medical literature, I use A.I. scribes to take medical notes, and I use privacy-compliant models when I need a second opinion. (32 words)",
+    "cn": "我也是其中之一——我现在经常用人工智能检索医学文献，用人工智能记录员做病历记录，在需要第二意见时使用符合隐私规定的模型。"
+  },
+  {
+    "id": "英语一新题型 2027年",
+    "en": "Being honest about our A.I. use, in my experience, strengthens trust between doctors and patients and will hopefully lead to better care. (22 words)",
+    "cn": "根据我的经验，坦诚说明我们对人工智能的使用会增强医患之间的信任，并有望带来更好的医疗服务。"
+  },
+  {
     "id": "英语二新题型 2010年",
     "en": "Both Boeing and Airbus have trumpeted the efficiency of their newest aircraft, the 787 and A350 respectively.",
     "cn": "波音和空客都在鼓吹各自最新机型——787和A350的性能。"
