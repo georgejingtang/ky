@@ -57,4 +57,4 @@
 
 ## 还没有答案的年份
 
-题目可以只写 `passage`、`num`、`context: []`、`stem`、`options`，省略 `answer`、`answerZh`、`basis`、`wrong`。网页会显示“暂无答案”，原文、试题和英汉对照照常显示。2027 英语一目前就是这样。
+题目可以只写 `passage`、`num`、`context: []`、`stem`、`options`，省略 `answer`、`answerZh`、`basis`、`wrong`。网页会显示“暂无答案”，原文、试题和英汉对照照常显示。2027 英语一、英语二目前就是这样。
